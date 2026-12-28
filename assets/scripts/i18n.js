@@ -7,7 +7,7 @@ const portfolioTranslations = {
       "socialDescription": "Segurança de aplicações, análise de vulnerabilidades, controles de acesso e automação, com base prática em desenvolvimento e operação.",
       "locale": "pt_BR",
       "imageAlt": "Carlos Gabriel — AppSec & DevSecOps",
-      "jobTitle": "Analista de Desenvolvimento de Sistemas Jr."
+      "jobTitle": "Analista de AppSec Jr."
     },
     "a11y": {
       "skip": "Pular para o conteúdo",
@@ -40,14 +40,14 @@ const portfolioTranslations = {
       "label": "Abrindo portfólio",
       "skip": "Pular",
       "command": "open carlos-gabriel --profile=appsec",
-      "line1": "perfil: analista de desenvolvimento jr.",
+      "line1": "perfil: Analista de AppSec Jr.",
       "line2": "AppSec · DevSecOps · Software Engineering",
       "ready": "portfólio pronto"
     },
     "hero": {
       "label": "Apresentação",
       "role": "AppSec / DevSecOps / Engenharia de Software",
-      "summary": "Trabalho na evolução de uma plataforma de segurança de aplicações, conectando análise de vulnerabilidades, controles de acesso e automação ao desenvolvimento. Código, integrações e operação sustentam minha atuação.",
+      "summary": "Na Evernow, reviso código e analiso alertas de segurança para identificar vulnerabilidades e falsos positivos.",
       "detailsLabel": "Informações profissionais",
       "location": "São Paulo, SP"
     },
@@ -112,11 +112,11 @@ const portfolioTranslations = {
     "experience": {
       "label": "Experiência profissional",
       "title": "Evolução com contexto<br>de <em>produto e operação</em>.",
-      "companyPeriod": "dez 2025 — atual",
+      "companyPeriod": "dez 2025 — nov 2026",
       "location": "Santo André, SP",
       "progression": "Progressão de estágio para Analista Jr. em junho de 2026.",
       "current": {
-        "period": "jun 2026 — atual",
+        "period": "jun 2026 — nov 2026",
         "role": "Analista de Desenvolvimento de Sistemas Jr.",
         "mode": "Presencial",
         "summary": "Atuação no XGuardian e no ecossistema de segurança de aplicações, conectando análise de vulnerabilidades, controles de acesso e automação ao ciclo de desenvolvimento.",
@@ -139,6 +139,11 @@ const portfolioTranslations = {
           "Implementação e acompanhamento de monitoramento com Zabbix e Grafana.",
           "Implantação interna do SysPass e produção de documentação e registros técnicos."
         ]
+      },
+      "evernow": {
+        "role": "Analista de AppSec Jr.",
+        "period": "nov 2026 — atual",
+        "summary": "Análise de vulnerabilidades e revisão de código para verificar as condições de exploração de cada achado e identificar falsos positivos."
       }
     },
     "expertise": {
@@ -171,7 +176,7 @@ const portfolioTranslations = {
       "label": "Sobre",
       "title": "Código é uma parte.<br>O <em>sistema inteiro</em> importa.",
       "lead": "Minha base é desenvolvimento. Meu foco é segurança de aplicações.",
-      "p1": "Na Xmart Solutions, participo da evolução do XGuardian, plataforma de AppSec e ASPM. Meu trabalho envolve contextualização de vulnerabilidades, relatórios de segurança, métricas e controles de acesso, conectando necessidades de segurança aos fluxos de desenvolvimento e uso da plataforma.",
+      "p1": "Na Evernow, analiso como os dados percorrem o código e quais validações podem impedir uma falha. Antes, na Xmart Solutions, trabalhei nos relatórios de segurança, nas métricas e nos controles de acesso do XGuardian, plataforma de gestão de segurança de aplicações (ASPM).",
       "p2": "Essa experiência se conecta à automação de QA, às integrações por APIs e MCP e à governança de agentes de IA. Linux, infraestrutura e observabilidade completam minha visão sobre como o software funciona, falha e pode melhorar.",
       "quote": "Entender o sistema. Investigar o risco. Construir com responsabilidade."
     },
@@ -180,11 +185,11 @@ const portfolioTranslations = {
       "title": "Base técnica em<br><em>evolução contínua</em>.",
       "academic": "Formação acadêmica",
       "certifications": "Certificações",
-      "inProgress": "Em andamento",
+      "inProgress": "Retorno previsto",
       "completed": "Concluído",
-      "unicid": {
+      "impacta": {
         "course": "Tecnologia em Análise e Desenvolvimento de Sistemas",
-        "period": "jun 2026 — previsão dez 2027"
+        "period": "fev 2027"
       },
       "senai": {
         "course": "Técnico em Desenvolvimento de Sistemas",
@@ -261,7 +266,7 @@ const portfolioTranslations = {
       "socialDescription": "Application security, vulnerability analysis, access controls, and automation, grounded in hands-on software development and operations.",
       "locale": "en_US",
       "imageAlt": "Carlos Gabriel — AppSec & DevSecOps",
-      "jobTitle": "Junior Systems Development Analyst"
+      "jobTitle": "Junior Application Security Analyst"
     },
     "a11y": {
       "skip": "Skip to content",
@@ -294,14 +299,14 @@ const portfolioTranslations = {
       "label": "Opening portfolio",
       "skip": "Skip",
       "command": "open carlos-gabriel --profile=appsec",
-      "line1": "profile: junior systems development analyst",
+      "line1": "profile: Junior Application Security Analyst",
       "line2": "AppSec · DevSecOps · Software Engineering",
       "ready": "portfolio ready"
     },
     "hero": {
       "label": "Introduction",
       "role": "AppSec / DevSecOps / Software Engineering",
-      "summary": "I contribute to an application security platform, connecting vulnerability analysis, access controls, and automation to development. Code, integrations, and operations underpin my work.",
+      "summary": "At Evernow, I review code and investigate security alerts to identify vulnerabilities and false positives.",
       "detailsLabel": "Professional details",
       "location": "São Paulo, Brazil"
     },
@@ -366,11 +371,11 @@ const portfolioTranslations = {
     "experience": {
       "label": "Professional experience",
       "title": "Growth across<br><em>product and operations</em>.",
-      "companyPeriod": "Dec 2025 — present",
+      "companyPeriod": "Dec 2025 — Nov 2026",
       "location": "Santo André, SP, Brazil",
       "progression": "Promoted from intern to Junior Analyst in June 2026.",
       "current": {
-        "period": "Jun 2026 — present",
+        "period": "Jun 2026 — Nov 2026",
         "role": "Junior Systems Development Analyst",
         "mode": "On-site",
         "summary": "Working on XGuardian and the application security ecosystem, connecting vulnerability analysis, access controls, and automation to the development lifecycle.",
@@ -393,6 +398,11 @@ const portfolioTranslations = {
           "Implemented and monitored Zabbix and Grafana.",
           "Deployed SysPass internally and produced technical documentation and records."
         ]
+      },
+      "evernow": {
+        "role": "Junior Application Security Analyst",
+        "period": "Nov 2026 — present",
+        "summary": "I review code to determine when a reported vulnerability can be triggered and identify false positives."
       }
     },
     "expertise": {
@@ -425,7 +435,7 @@ const portfolioTranslations = {
       "label": "About",
       "title": "Code is one part.<br>The <em>whole system</em> matters.",
       "lead": "My foundation is development. My focus is application security.",
-      "p1": "At Xmart Solutions, I contribute to XGuardian, an AppSec and ASPM platform. My work involves vulnerability context, security reports, metrics, and access controls, connecting security needs to development workflows and day-to-day platform use.",
+      "p1": "At Evernow, I trace how data moves through code and check which safeguards can prevent a vulnerability. At Xmart Solutions, I worked on security reports, metrics and access controls for XGuardian, an application security posture management (ASPM) platform.",
       "p2": "That experience connects to QA automation, API and MCP integrations, and AI agent governance. Linux, infrastructure, and observability round out my view of how software works, fails, and improves.",
       "quote": "Understand the system. Investigate the risk. Build responsibly."
     },
@@ -434,11 +444,11 @@ const portfolioTranslations = {
       "title": "A technical foundation<br>in <em>continuous development</em>.",
       "academic": "Education",
       "certifications": "Certifications",
-      "inProgress": "In progress",
+      "inProgress": "Returning",
       "completed": "Completed",
-      "unicid": {
+      "impacta": {
         "course": "Associate Degree in Systems Analysis and Development",
-        "period": "Jun 2026 — expected Dec 2027"
+        "period": "Feb 2027"
       },
       "senai": {
         "course": "Technical Diploma in Systems Development",
@@ -515,7 +525,7 @@ const portfolioTranslations = {
       "socialDescription": "Seguridad de aplicaciones, análisis de vulnerabilidades, controles de acceso y automatización, con base práctica en desarrollo y operaciones.",
       "locale": "es_ES",
       "imageAlt": "Carlos Gabriel — AppSec & DevSecOps",
-      "jobTitle": "Analista Jr. de Desarrollo de Sistemas"
+      "jobTitle": "Analista Jr. de AppSec"
     },
     "a11y": {
       "skip": "Saltar al contenido",
@@ -548,14 +558,14 @@ const portfolioTranslations = {
       "label": "Abriendo portafolio",
       "skip": "Saltar",
       "command": "open carlos-gabriel --profile=appsec",
-      "line1": "perfil: analista jr. de desarrollo de sistemas",
+      "line1": "perfil: Analista Jr. de AppSec",
       "line2": "AppSec · DevSecOps · Software Engineering",
       "ready": "portafolio listo"
     },
     "hero": {
       "label": "Presentación",
       "role": "AppSec / DevSecOps / Ingeniería de Software",
-      "summary": "Trabajo en la evolución de una plataforma de seguridad de aplicaciones, conectando análisis de vulnerabilidades, controles de acceso y automatización con el desarrollo. El código, las integraciones y las operaciones sustentan mi trabajo.",
+      "summary": "En Evernow, reviso código y analizo alertas de seguridad para identificar vulnerabilidades y falsos positivos.",
       "detailsLabel": "Información profesional",
       "location": "São Paulo, Brasil"
     },
@@ -620,11 +630,11 @@ const portfolioTranslations = {
     "experience": {
       "label": "Experiencia profesional",
       "title": "Evolución con contexto<br>de <em>producto y operaciones</em>.",
-      "companyPeriod": "dic 2025 — actualidad",
+      "companyPeriod": "dic 2025 — nov 2026",
       "location": "Santo André, SP, Brasil",
       "progression": "Promoción de becario a Analista Jr. en junio de 2026.",
       "current": {
-        "period": "jun 2026 — actualidad",
+        "period": "jun 2026 — nov 2026",
         "role": "Analista Jr. de Desarrollo de Sistemas",
         "mode": "Presencial",
         "summary": "Trabajo en XGuardian y en el ecosistema de seguridad de aplicaciones, conectando análisis de vulnerabilidades, controles de acceso y automatización con el ciclo de desarrollo.",
@@ -647,6 +657,11 @@ const portfolioTranslations = {
           "Implementación y seguimiento del monitoreo con Zabbix y Grafana.",
           "Implantación interna de SysPass y elaboración de documentación y registros técnicos."
         ]
+      },
+      "evernow": {
+        "role": "Analista Jr. de AppSec",
+        "period": "nov 2026 — actualidad",
+        "summary": "Reviso el código para determinar en qué condiciones puede producirse una vulnerabilidad y detectar falsos positivos."
       }
     },
     "expertise": {
@@ -679,7 +694,7 @@ const portfolioTranslations = {
       "label": "Sobre mí",
       "title": "El código es una parte.<br>Importa <em>todo el sistema</em>.",
       "lead": "Mi base es el desarrollo. Mi foco es la seguridad de aplicaciones.",
-      "p1": "En Xmart Solutions, participo en la evolución de XGuardian, una plataforma de AppSec y ASPM. Mi trabajo incluye contextualización de vulnerabilidades, informes de seguridad, métricas y controles de acceso, conectando necesidades de seguridad con los flujos de desarrollo y uso de la plataforma.",
+      "p1": "En Evernow, analizo el flujo de datos en el código y las validaciones que pueden evitar una vulnerabilidad. En Xmart Solutions, trabajé en informes de seguridad, métricas y controles de acceso de XGuardian, una plataforma de gestión de seguridad de aplicaciones (ASPM).",
       "p2": "Esta experiencia se conecta con automatización de QA, integraciones por API y MCP y gobernanza de agentes de IA. Linux, infraestructura y observabilidad completan mi visión de cómo funciona y mejora el software.",
       "quote": "Entender el sistema. Investigar el riesgo. Construir con responsabilidad."
     },
@@ -688,11 +703,11 @@ const portfolioTranslations = {
       "title": "Base técnica en<br><em>evolución continua</em>.",
       "academic": "Formación académica",
       "certifications": "Certificaciones",
-      "inProgress": "En curso",
+      "inProgress": "Regreso previsto",
       "completed": "Finalizado",
-      "unicid": {
+      "impacta": {
         "course": "Tecnología en Análisis y Desarrollo de Sistemas",
-        "period": "jun 2026 — previsión dic 2027"
+        "period": "feb 2027"
       },
       "senai": {
         "course": "Técnico en Desarrollo de Sistemas",
